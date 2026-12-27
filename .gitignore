@@ -3,3 +3,9 @@
 !.env.example
 data/
 backups/
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+backups/
